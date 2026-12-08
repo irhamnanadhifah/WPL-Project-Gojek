@@ -3,8 +3,6 @@
 Aplikasi desktop pemesanan makanan berbasis **Java Swing GUI** yang dibuat menggunakan **Apache NetBeans IDE (GUI Builder / Drag & Drop)** untuk memenuhi tugas mata kuliah **Workshop Pemrograman Lanjut**.
 
 ## Fitur Utama
-## Fitur Utama
-
 ### 1. Login Pengguna (`FrameLogin`)
 - Halaman login sebagai akses awal untuk masuk ke aplikasi.
 - Validasi data pengguna sebelum masuk ke halaman utama.
