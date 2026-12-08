@@ -1,4 +1,4 @@
-# AppGoFood — Sistem Pemesanan Makanan (Java Swing)
+# GoFood Mini — Sistem Pemesanan Makanan (Java Swing)
 
 Aplikasi desktop pemesanan makanan berbasis **Java Swing GUI** yang dibuat menggunakan **Apache NetBeans IDE (GUI Builder / Drag & Drop)** untuk memenuhi tugas mata kuliah **Workshop Pemrograman Lanjut**.
 
