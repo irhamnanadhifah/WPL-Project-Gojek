@@ -68,6 +68,8 @@ Pengguna dapat memilih beberapa metode pembayaran:
   - Rp200.000
   - Rp250.000
   - Rp300.000
+  - Rp1.000.000
+  - Rp2.000.000
 - Memperbarui saldo setelah transaksi top up.
 - Memeriksa kecukupan saldo sebelum pembayaran.
 - Saldo menggunakan sistem simulasi dan penyimpanan lokal.
